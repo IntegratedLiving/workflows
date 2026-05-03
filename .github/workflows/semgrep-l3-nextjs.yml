@@ -1,0 +1,137 @@
+# Reusable Semgrep SAST L3 Gate — Next.js / TypeScript
+# Source of truth for AWA / IntegratedLiving Next.js repos.
+#
+# Usage in caller repo (.github/workflows/semgrep.yml):
+#
+#   name: Semgrep SAST (L3 Gate)
+#   on:
+#     push:
+#       branches: [main, master]
+#     pull_request:
+#       branches: [main, master]
+#     schedule:
+#       - cron: '0 6 * * 1'
+#   permissions:
+#     contents: read
+#     security-events: write
+#     pull-requests: write
+#   jobs:
+#     semgrep:
+#       uses: IntegratedLiving/workflows/.github/workflows/semgrep-l3-nextjs.yml@v1
+#
+# Pin to @v1 (or @main while iterating). Tags are documented in the README
+# of IntegratedLiving/workflows.
+
+name: Semgrep SAST L3 Gate (Reusable — Next.js)
+
+on:
+  workflow_call:
+    inputs:
+      semgrep-timeout:
+        description: "Per-rule timeout in seconds (passed to semgrep --timeout)"
+        type: string
+        default: "300"
+        required: false
+      sarif-category:
+        description: "SARIF category for the GitHub Security tab"
+        type: string
+        default: "semgrep-typescript"
+        required: false
+    secrets:
+      SEMGREP_APP_TOKEN:
+        description: "Optional — set if the caller has a Semgrep Cloud account"
+        required: false
+
+jobs:
+  semgrep:
+    name: Semgrep SAST — TypeScript/Next.js
+    runs-on: ubuntu-latest
+    container:
+      image: returntocorp/semgrep
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Semgrep (open-source mode)
+        id: semgrep
+        env:
+          SEMGREP_APP_TOKEN: ${{ secrets.SEMGREP_APP_TOKEN }}
+          SEMGREP_TIMEOUT: ${{ inputs.semgrep-timeout }}
+        run: |
+          semgrep scan \
+            --config p/typescript \
+            --config p/owasp-top-ten \
+            --config p/secrets \
+            --sarif \
+            --output semgrep-results.sarif \
+            --error \
+            --severity ERROR \
+            --timeout "$SEMGREP_TIMEOUT" \
+            --jobs 2
+
+      - name: Upload SARIF to GitHub Security tab
+        # GHAS-only on private repos. continue-on-error so the gate
+        # still passes when GHAS is not enabled (private + no licence).
+        if: always()
+        continue-on-error: true
+        uses: github/codeql-action/upload-sarif@v3
+        with:
+          sarif_file: semgrep-results.sarif
+          category: ${{ inputs.sarif-category }}
+
+      - name: Post PR comment on findings
+        if: failure() && github.event_name == 'pull_request'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            let sarif;
+            try {
+              sarif = JSON.parse(fs.readFileSync('semgrep-results.sarif', 'utf8'));
+            } catch (e) {
+              core.info('No SARIF file — scan may have failed before output.');
+              return;
+            }
+
+            const runs = sarif.runs || [];
+            const results = runs.flatMap(r => r.results || []);
+            const blocking = results.filter(r =>
+              r.level === 'error' || (r.properties && r.properties.severity === 'ERROR')
+            );
+
+            if (blocking.length === 0) return;
+
+            const lines = blocking.slice(0, 20).map(r => {
+              const loc = r.locations?.[0]?.physicalLocation;
+              const file = loc?.artifactLocation?.uri || 'unknown';
+              const line = loc?.region?.startLine || '?';
+              const msg  = r.message?.text || r.ruleId || 'No message';
+              return `- \`${file}:${line}\` — ${msg}`;
+            });
+
+            const extra = blocking.length > 20
+              ? `\n_…and ${blocking.length - 20} more. See the Security tab for full results._`
+              : '';
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: [
+                '## Semgrep SAST — L3 Gate FAILED',
+                '',
+                `**${blocking.length} CRITICAL/HIGH finding(s) must be resolved before merge.**`,
+                '',
+                lines.join('\n'),
+                extra,
+                '',
+                '> Full details: **Actions → Semgrep SAST (L3 Gate)** or **Security → Code scanning**',
+              ].join('\n'),
+            });
+
+      - name: Confirm L3 PASSED
+        if: success()
+        run: echo "Semgrep L3 Gate PASSED — no CRITICAL/HIGH findings."
