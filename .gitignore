@@ -2,3 +2,5 @@
 # Security — never commit ACT tooling keys/artifacts
 .act/
 *.pem
+
+graphify-out/
