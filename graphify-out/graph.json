@@ -1,0 +1,796 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "tier.json",
+      "file_type": "code",
+      "source_file": ".act/tier.json",
+      "source_location": "L1",
+      "id": "act_tier_json",
+      "community": 7,
+      "norm_label": "tier.json"
+    },
+    {
+      "label": "tier",
+      "file_type": "code",
+      "source_file": ".act/tier.json",
+      "source_location": "L2",
+      "id": "act_tier_tier",
+      "community": 7,
+      "norm_label": "tier"
+    },
+    {
+      "label": "report.json",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L1",
+      "id": "act_report_json",
+      "community": 1,
+      "norm_label": "report.json"
+    },
+    {
+      "label": "project",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L2",
+      "id": "act_report_project",
+      "community": 6,
+      "norm_label": "project"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L3",
+      "id": "act_report_project_name",
+      "community": 6,
+      "norm_label": "name"
+    },
+    {
+      "label": "tier",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L4",
+      "id": "act_report_project_tier",
+      "community": 6,
+      "norm_label": "tier"
+    },
+    {
+      "label": "scan",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L6",
+      "id": "act_report_scan",
+      "community": 1,
+      "norm_label": "scan"
+    },
+    {
+      "label": "completed_at",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L7",
+      "id": "act_report_scan_completed_at",
+      "community": 1,
+      "norm_label": "completed_at"
+    },
+    {
+      "label": "gates",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L9",
+      "id": "act_report_gates",
+      "community": 1,
+      "norm_label": "gates"
+    },
+    {
+      "label": "findings_summary",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L10",
+      "id": "act_report_findings_summary",
+      "community": 1,
+      "norm_label": "findings_summary"
+    },
+    {
+      "label": "critical",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L11",
+      "id": "act_report_findings_summary_critical",
+      "community": 1,
+      "norm_label": "critical"
+    },
+    {
+      "label": "high",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L12",
+      "id": "act_report_findings_summary_high",
+      "community": 1,
+      "norm_label": "high"
+    },
+    {
+      "label": "medium",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L13",
+      "id": "act_report_findings_summary_medium",
+      "community": 1,
+      "norm_label": "medium"
+    },
+    {
+      "label": "low",
+      "file_type": "code",
+      "source_file": ".act/report.json",
+      "source_location": "L14",
+      "id": "act_report_findings_summary_low",
+      "community": 1,
+      "norm_label": "low"
+    },
+    {
+      "label": "index.json",
+      "file_type": "code",
+      "source_file": ".act/index.json",
+      "source_location": "L1",
+      "id": "act_index_json",
+      "community": 0,
+      "norm_label": "index.json"
+    },
+    {
+      "label": "project",
+      "file_type": "code",
+      "source_file": ".act/index.json",
+      "source_location": "L2",
+      "id": "act_index_project",
+      "community": 0,
+      "norm_label": "project"
+    },
+    {
+      "label": "path",
+      "file_type": "code",
+      "source_file": ".act/index.json",
+      "source_location": "L3",
+      "id": "act_index_project_path",
+      "community": 0,
+      "norm_label": "path"
+    },
+    {
+      "label": "tier",
+      "file_type": "code",
+      "source_file": ".act/index.json",
+      "source_location": "L4",
+      "id": "act_index_project_tier",
+      "community": 0,
+      "norm_label": "tier"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": ".act/index.json",
+      "source_location": "L5",
+      "id": "act_index_project_name",
+      "community": 0,
+      "norm_label": "name"
+    },
+    {
+      "label": "devflow_id",
+      "file_type": "code",
+      "source_file": ".act/index.json",
+      "source_location": "L6",
+      "id": "act_index_project_devflow_id",
+      "community": 0,
+      "norm_label": "devflow_id"
+    },
+    {
+      "label": "gates",
+      "file_type": "code",
+      "source_file": ".act/index.json",
+      "source_location": "L8",
+      "id": "act_index_gates",
+      "community": 0,
+      "norm_label": "gates"
+    },
+    {
+      "label": "last_scan_at",
+      "file_type": "code",
+      "source_file": ".act/index.json",
+      "source_location": "L9",
+      "id": "act_index_last_scan_at",
+      "community": 0,
+      "norm_label": "last_scan_at"
+    },
+    {
+      "label": "findings_count",
+      "file_type": "code",
+      "source_file": ".act/index.json",
+      "source_location": "L10",
+      "id": "act_index_findings_count",
+      "community": 0,
+      "norm_label": "findings_count"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "readme_md",
+      "community": 2,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "IntegratedLiving \u2014 Reusable GitHub Actions Workflows",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "id": "workflows_readme_integratedliving_reusable_github_actions_workflows",
+      "community": 2,
+      "norm_label": "integratedliving \u2014 reusable github actions workflows"
+    },
+    {
+      "label": "Available Workflows",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L7",
+      "id": "workflows_readme_available_workflows",
+      "community": 2,
+      "norm_label": "available workflows"
+    },
+    {
+      "label": "`semgrep-l3-nextjs.yml` \u2014 Semgrep SAST L3 Gate (Next.js / TypeScript)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "id": "workflows_readme_semgrep_l3_nextjs_yml_semgrep_sast_l3_gate_next_js_typescript",
+      "community": 2,
+      "norm_label": "`semgrep-l3-nextjs.yml` \u2014 semgrep sast l3 gate (next.js / typescript)"
+    },
+    {
+      "label": "code:yaml (name: Semgrep SAST (L3 Gate))",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L15",
+      "id": "workflows_readme_codeblock_1",
+      "community": 2,
+      "norm_label": "code:yaml (name: semgrep sast (l3 gate))"
+    },
+    {
+      "label": "Versioning",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L43",
+      "id": "workflows_readme_versioning",
+      "community": 2,
+      "norm_label": "versioning"
+    },
+    {
+      "label": "Adding a New Workflow",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L53",
+      "id": "workflows_readme_adding_a_new_workflow",
+      "community": 2,
+      "norm_label": "adding a new workflow"
+    },
+    {
+      "label": "test-report.md",
+      "file_type": "document",
+      "source_file": "docs/test-report.md",
+      "source_location": "L1",
+      "id": "docs_test_report_md",
+      "community": 5,
+      "norm_label": "test-report.md"
+    },
+    {
+      "label": "Test Report \u2014 workflows",
+      "file_type": "document",
+      "source_file": "docs/test-report.md",
+      "source_location": "L2",
+      "id": "docs_test_report_test_report_workflows",
+      "community": 5,
+      "norm_label": "test report \u2014 workflows"
+    },
+    {
+      "label": "Test Results",
+      "file_type": "document",
+      "source_file": "docs/test-report.md",
+      "source_location": "L5",
+      "id": "docs_test_report_test_results",
+      "community": 5,
+      "norm_label": "test results"
+    },
+    {
+      "label": "Summary",
+      "file_type": "document",
+      "source_file": "docs/test-report.md",
+      "source_location": "L11",
+      "id": "docs_test_report_summary",
+      "community": 5,
+      "norm_label": "summary"
+    },
+    {
+      "label": "build-evidence.md",
+      "file_type": "document",
+      "source_file": "docs/build-evidence.md",
+      "source_location": "L1",
+      "id": "docs_build_evidence_md",
+      "community": 4,
+      "norm_label": "build-evidence.md"
+    },
+    {
+      "label": "Build Evidence \u2014 workflows",
+      "file_type": "document",
+      "source_file": "docs/build-evidence.md",
+      "source_location": "L2",
+      "id": "docs_build_evidence_build_evidence_workflows",
+      "community": 4,
+      "norm_label": "build evidence \u2014 workflows"
+    },
+    {
+      "label": "Build Summary",
+      "file_type": "document",
+      "source_file": "docs/build-evidence.md",
+      "source_location": "L4",
+      "id": "docs_build_evidence_build_summary",
+      "community": 4,
+      "norm_label": "build summary"
+    },
+    {
+      "label": "Scan Results",
+      "file_type": "document",
+      "source_file": "docs/build-evidence.md",
+      "source_location": "L7",
+      "id": "docs_build_evidence_scan_results",
+      "community": 4,
+      "norm_label": "scan results"
+    },
+    {
+      "label": "What was built",
+      "file_type": "document",
+      "source_file": "docs/build-evidence.md",
+      "source_location": "L12",
+      "id": "docs_build_evidence_what_was_built",
+      "community": 4,
+      "norm_label": "what was built"
+    },
+    {
+      "label": "project-plan.md",
+      "file_type": "document",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L1",
+      "id": "docs_plans_project_plan_md",
+      "community": 3,
+      "norm_label": "project-plan.md"
+    },
+    {
+      "label": "Project Plan \u2014 workflows",
+      "file_type": "document",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L2",
+      "id": "plans_project_plan_project_plan_workflows",
+      "community": 3,
+      "norm_label": "project plan \u2014 workflows"
+    },
+    {
+      "label": "Milestones",
+      "file_type": "document",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L4",
+      "id": "plans_project_plan_milestones",
+      "community": 3,
+      "norm_label": "milestones"
+    },
+    {
+      "label": "Risk Register",
+      "file_type": "document",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L11",
+      "id": "plans_project_plan_risk_register",
+      "community": 3,
+      "norm_label": "risk register"
+    },
+    {
+      "label": "Test Plan",
+      "file_type": "document",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L17",
+      "id": "plans_project_plan_test_plan",
+      "community": 3,
+      "norm_label": "test plan"
+    },
+    {
+      "label": "Success Criteria",
+      "file_type": "document",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L20",
+      "id": "plans_project_plan_success_criteria",
+      "community": 3,
+      "norm_label": "success criteria"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/tier.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "act_tier_json",
+      "target": "act_tier_tier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "act_report_json",
+      "target": "act_report_findings_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "act_report_json",
+      "target": "act_report_gates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "act_report_json",
+      "target": "act_report_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "act_report_json",
+      "target": "act_report_scan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "act_report_project",
+      "target": "act_report_project_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "act_report_project",
+      "target": "act_report_project_tier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "act_report_scan",
+      "target": "act_report_scan_completed_at",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "act_report_findings_summary",
+      "target": "act_report_findings_summary_critical",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "act_report_findings_summary",
+      "target": "act_report_findings_summary_high",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "act_report_findings_summary",
+      "target": "act_report_findings_summary_low",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/report.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "act_report_findings_summary",
+      "target": "act_report_findings_summary_medium",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/index.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "act_index_json",
+      "target": "act_index_findings_count",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/index.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "act_index_json",
+      "target": "act_index_gates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/index.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "act_index_json",
+      "target": "act_index_last_scan_at",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/index.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "act_index_json",
+      "target": "act_index_project",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/index.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "act_index_project",
+      "target": "act_index_project_devflow_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/index.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "act_index_project",
+      "target": "act_index_project_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/index.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "act_index_project",
+      "target": "act_index_project_path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".act/index.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "act_index_project",
+      "target": "act_index_project_tier",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme_md",
+      "target": "workflows_readme_integratedliving_reusable_github_actions_workflows",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "workflows_readme_integratedliving_reusable_github_actions_workflows",
+      "target": "workflows_readme_adding_a_new_workflow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "workflows_readme_integratedliving_reusable_github_actions_workflows",
+      "target": "workflows_readme_available_workflows",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "workflows_readme_integratedliving_reusable_github_actions_workflows",
+      "target": "workflows_readme_versioning",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "workflows_readme_available_workflows",
+      "target": "workflows_readme_semgrep_l3_nextjs_yml_semgrep_sast_l3_gate_next_js_typescript",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "workflows_readme_semgrep_l3_nextjs_yml_semgrep_sast_l3_gate_next_js_typescript",
+      "target": "workflows_readme_codeblock_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/test-report.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "docs_test_report_md",
+      "target": "docs_test_report_test_report_workflows",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/test-report.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "docs_test_report_test_report_workflows",
+      "target": "docs_test_report_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/test-report.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "docs_test_report_test_report_workflows",
+      "target": "docs_test_report_test_results",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/build-evidence.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "docs_build_evidence_md",
+      "target": "docs_build_evidence_build_evidence_workflows",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/build-evidence.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "docs_build_evidence_build_evidence_workflows",
+      "target": "docs_build_evidence_build_summary",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/build-evidence.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_build_evidence_build_evidence_workflows",
+      "target": "docs_build_evidence_scan_results",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/build-evidence.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "docs_build_evidence_build_evidence_workflows",
+      "target": "docs_build_evidence_what_was_built",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "docs_plans_project_plan_md",
+      "target": "plans_project_plan_project_plan_workflows",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "plans_project_plan_project_plan_workflows",
+      "target": "plans_project_plan_milestones",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "plans_project_plan_project_plan_workflows",
+      "target": "plans_project_plan_risk_register",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "plans_project_plan_project_plan_workflows",
+      "target": "plans_project_plan_success_criteria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/plans/project-plan.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "plans_project_plan_project_plan_workflows",
+      "target": "plans_project_plan_test_plan",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "6ff8474545754c88cd0b71dc286e06dcf86a014f"
+}
